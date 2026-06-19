@@ -1,0 +1,668 @@
+{% extends "base.html" %}
+
+{% block title %}BuildMat.com - Your Trusted Building Materials Marketplace{% endblock %}
+
+{% block content %}
+    <section class="hero" id="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background: linear-gradient(135deg, rgba(74, 72, 48, 0.85), rgba(74, 72, 48, 0.7)), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1920') center/cover;">
+                <div class="slide-content">
+                    <h1>Quality Building Materials<br>for Every Project</h1>
+                    <p>Discover premium construction supplies from trusted suppliers</p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary btn-lg">Shop Now</a>
+                        <a href="#" class="btn btn-outline btn-lg">Explore Products</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, rgba(74, 72, 48, 0.85), rgba(74, 72, 48, 0.7)), url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920') center/cover;">
+                <div class="slide-content">
+                    <h1>Connect with<br>Trusted Suppliers</h1>
+                    <p>Partner with verified suppliers across the nation</p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary btn-lg">Find Suppliers</a>
+                        <a href="#" class="btn btn-outline btn-lg">Join Today</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, rgba(74, 72, 48, 0.85), rgba(74, 72, 48, 0.7)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920') center/cover;">
+                <div class="slide-content">
+                    <h1>Everything You Need<br>to Build Better</h1>
+                    <p>Complete range of building materials under one roof</p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary btn-lg">Get Started</a>
+                        <a href="#" class="btn btn-outline btn-lg">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-arrow prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-arrow next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="slider-dots" id="sliderDots">
+            <div class="dot active" data-slide="0"></div>
+            <div class="dot" data-slide="1"></div>
+            <div class="dot" data-slide="2"></div>
+        </div>
+    </section>
+
+    <section class="section categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Shop by Category</h2>
+                <p>Find everything you need for your construction project</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-bricks"></i></div>
+                    <h3>Cement</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-grip-lines"></i></div>
+                    <h3>Iron Rods</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-cube"></i></div>
+                    <h3>Blocks</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-home"></i></div>
+                    <h3>Roofing Sheets</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-th-large"></i></div>
+                    <h3>Tiles</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Paints</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-door-open"></i></div>
+                    <h3>Doors</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-window-maximize"></i></div>
+                    <h3>Windows</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Electrical</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-wrench"></i></div>
+                    <h3>Plumbing</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <p>Premium quality materials for your construction needs</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #e8e0d0, #d4cbb8);">
+                        <i class="fas fa-bricks fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge in-stock">In Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cement</span>
+                        <h3 class="product-name">Portland Cement Grade 43</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>(128)</span>
+                        </div>
+                        <p class="product-supplier">By: BuildTech Supplies</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦5,800</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #d0d8e8, #b8c4d4);">
+                        <i class="fas fa-grip-lines fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge in-stock">In Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Iron Rods</span>
+                        <h3 class="product-name">16mm Iron Rod (12m)</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(256)</span>
+                        </div>
+                        <p class="product-supplier">By: SteelMaster Nigeria</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦8,500</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #e8d0d0, #d4b8b8);">
+                        <i class="fas fa-cube fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge in-stock">In Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Blocks</span>
+                        <h3 class="product-name">6-Inch Hollow Blocks</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            <span>(89)</span>
+                        </div>
+                        <p class="product-supplier">By: BlockWorks Limited</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦380</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #d0e8d8, #b8d4c4);">
+                        <i class="fas fa-home fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge low-stock">Low Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Roofing</span>
+                        <h3 class="product-name">Aluminum Roofing Sheets</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>(167)</span>
+                        </div>
+                        <p class="product-supplier">By: RoofTech Industries</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦4,200</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #e8e8d0, #d4d4b8);">
+                        <i class="fas fa-th-large fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge in-stock">In Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Tiles</span>
+                        <h3 class="product-name">Ceramic Floor Tiles (60x60)</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(312)</span>
+                        </div>
+                        <p class="product-supplier">By: TileMaster Global</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦3,500</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #d0e0e8, #b8ccd4);">
+                        <i class="fas fa-palette fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge in-stock">In Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Paints</span>
+                        <h3 class="product-name">Premium Emulsion Paint (20L)</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            <span>(198)</span>
+                        </div>
+                        <p class="product-supplier">By: ColorWorx Paints</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦12,500</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #e0d0e8, #ccb8d4);">
+                        <i class="fas fa-door-open fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge in-stock">In Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Doors</span>
+                        <h3 class="product-name">Wooden Door (3ft)</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>(76)</span>
+                        </div>
+                        <p class="product-supplier">By: DoorCraft Nigeria</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦28,000</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #d8e8d0, #c4d4b8);">
+                        <i class="fas fa-window-maximize fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge out-of-stock">Out of Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Windows</span>
+                        <h3 class="product-name">Aluminum Casement Window</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(145)</span>
+                        </div>
+                        <p class="product-supplier">By: WindowTech Solutions</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦18,500</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm disabled"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #e8d8d0, #d4c4b8);">
+                        <i class="fas fa-bolt fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge in-stock">In Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Electrical</span>
+                        <h3 class="product-name">Copper Cable (2.5mm)</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>(210)</span>
+                        </div>
+                        <p class="product-supplier">By: ElectroMax Ltd</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦950</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #d0d8e8, #b8c4d4);">
+                        <i class="fas fa-wrench fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge in-stock">In Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Plumbing</span>
+                        <h3 class="product-name">PVC Pipe (4 inches)</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            <span>(178)</span>
+                        </div>
+                        <p class="product-supplier">By: PipeTech Industries</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦1,250</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #e8e0d0, #d4cbb8);">
+                        <i class="fas fa-bricks fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge in-stock">In Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cement</span>
+                        <h3 class="product-name">Rapid Hardening Cement</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(95)</span>
+                        </div>
+                        <p class="product-supplier">By: QuickSet Materials</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦6,500</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background: linear-gradient(135deg, #d0e0e8, #b8ccd4);">
+                        <i class="fas fa-grip-lines fa-4x" style="color: #4A4830; opacity: 0.3;"></i>
+                        <span class="badge in-stock">In Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Iron Rods</span>
+                        <h3 class="product-name">12mm Iron Rod (12m)</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>(287)</span>
+                        </div>
+                        <p class="product-supplier">By: MetalTech Supplies</p>
+                        <div class="product-footer">
+                            <span class="product-price">₦6,800</span>
+                            <div class="product-actions">
+                                <button class="btn btn-outline btn-sm">View</button>
+                                <button class="btn btn-primary btn-sm"><i class="fas fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose BuildMat.com</h2>
+                <p>Experience the difference with our premium marketplace</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>Verified Suppliers</h3>
+                    <p>All suppliers are thoroughly vetted and verified</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-tags"></i></div>
+                    <h3>Competitive Prices</h3>
+                    <p>Get the best deals in the market</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Nationwide Delivery</h3>
+                    <p>Fast and reliable delivery anywhere</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Quality Assurance</h3>
+                    <p>Premium quality materials guaranteed</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-lock"></i></div>
+                    <h3>Secure Transactions</h3>
+                    <p>Your payments are safe and protected</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Customer Support</h3>
+                    <p>Dedicated support 24/7 for you</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section suppliers">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Suppliers</h2>
+                <p>Partner with trusted companies in the industry</p>
+            </div>
+            <div class="suppliers-grid">
+                <div class="supplier-card">
+                    <div class="supplier-logo">BT</div>
+                    <h3>BuildTech Supplies</h3>
+                    <p class="supplier-years"><i class="fas fa-calendar"></i> 15+ Years in Business</p>
+                    <p class="supplier-materials"><i class="fas fa-box"></i> Cement, Blocks, Iron Rods</p>
+                    <button class="btn btn-primary">View Profile</button>
+                </div>
+                <div class="supplier-card">
+                    <div class="supplier-logo">SM</div>
+                    <h3>SteelMaster Nigeria</h3>
+                    <p class="supplier-years"><i class="fas fa-calendar"></i> 20+ Years in Business</p>
+                    <p class="supplier-materials"><i class="fas fa-box"></i> Iron Rods, Steel, Metal Products</p>
+                    <button class="btn btn-primary">View Profile</button>
+                </div>
+                <div class="supplier-card">
+                    <div class="supplier-logo">BW</div>
+                    <h3>BlockWorks Limited</h3>
+                    <p class="supplier-years"><i class="fas fa-calendar"></i> 12+ Years in Business</p>
+                    <p class="supplier-materials"><i class="fas fa-box"></i> Blocks, Concrete, Precast</p>
+                    <button class="btn btn-primary">View Profile</button>
+                </div>
+                <div class="supplier-card">
+                    <div class="supplier-logo">RT</div>
+                    <h3>RoofTech Industries</h3>
+                    <p class="supplier-years"><i class="fas fa-calendar"></i> 18+ Years in Business</p>
+                    <p class="supplier-materials"><i class="fas fa-box"></i> Roofing, Gutters, Insulation</p>
+                    <button class="btn btn-primary">View Profile</button>
+                </div>
+                <div class="supplier-card">
+                    <div class="supplier-logo">TM</div>
+                    <h3>TileMaster Global</h3>
+                    <p class="supplier-years"><i class="fas fa-calendar"></i> 14+ Years in Business</p>
+                    <p class="supplier-materials"><i class="fas fa-box"></i> Tiles, Marble, Granite</p>
+                    <button class="btn btn-primary">View Profile</button>
+                </div>
+                <div class="supplier-card">
+                    <div class="supplier-logo">CW</div>
+                    <h3>ColorWorx Paints</h3>
+                    <p class="supplier-years"><i class="fas fa-calendar"></i> 10+ Years in Business</p>
+                    <p class="supplier-materials"><i class="fas fa-box"></i> Paints, Coatings, Chemicals</p>
+                    <button class="btn btn-primary">View Profile</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5000">0</div>
+                    <div class="stat-label">Products</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Suppliers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="20000">0</div>
+                    <div class="stat-label">Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="36">0</div>
+                    <div class="stat-label">States Covered</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <p>Trusted by thousands of builders and contractors</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"BuildMat.com has completely transformed how I source materials. The quality is outstanding and delivery is always on time!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AO</div>
+                        <div class="author-info">
+                            <h4>Adewale Ogunseye</h4>
+                            <p>Construction Manager</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Excellent platform! I found all the materials I needed at competitive prices. The verified suppliers give peace of mind."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">FC</div>
+                        <div class="author-info">
+                            <h4>Fatima Chukwu</h4>
+                            <p>Real Estate Developer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Fast delivery, great customer service, and quality products. BuildMat.com is now my go-to for all construction needs."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">IM</div>
+                        <div class="author-info">
+                            <h4>Ibrahim Musa</h4>
+                            <p>Building Contractor</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The variety of products and trusted suppliers make this platform invaluable. I've saved both time and money!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ZE</div>
+                        <div class="author-info">
+                            <h4>Zainab Eze</h4>
+                            <p>Architect</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Source Building Materials Easily?</h2>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary btn-lg">Browse Products</a>
+                    <a href="#" class="btn btn-outline-light btn-lg">Become a Supplier</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Stay Updated</h2>
+                    <p>Get the latest deals, new products, and industry news</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about-preview">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800" alt="About BuildMat.com">
+                </div>
+                <div class="about-content">
+                    <h2>About BuildMat.com</h2>
+                    <p class="lead">Your Trusted Building Materials Marketplace</p>
+                    <div class="mission-vision">
+                        <div class="mv-item">
+                            <i class="fas fa-bullseye"></i>
+                            <div>
+                                <h3>Our Mission</h3>
+                                <p>To connect builders and suppliers with quality materials at competitive prices, making construction easier and more efficient across Nigeria.</p>
+                            </div>
+                        </div>
+                        <div class="mv-item">
+                            <i class="fas fa-eye"></i>
+                            <div>
+                                <h3>Our Vision</h3>
+                                <p>To be the leading building materials marketplace in Africa, setting standards for quality, trust, and innovation in the construction industry.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>We'd love to hear from you</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Construction Avenue, Victoria Island, Lagos, Nigeria</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@buildmat.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+234 801 234 5678</p>
+                        </div>
+                    </div>
+                    <div class="map-placeholder">
+                        <i class="fas fa-map fa-3x"></i>
+                        <p>Map Location</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}
