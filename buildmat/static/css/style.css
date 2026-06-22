@@ -246,8 +246,12 @@ body {
 
 .hero {
     position: relative;
-    height: 700px;
+    height: 400px;
+    max-width: 60%;
+    margin: 15px auto 0;
     overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(74, 72, 48, 0.2);
 }
 
 .hero-slider {
@@ -281,7 +285,7 @@ body {
 }
 
 .slide-content h1 {
-    font-size: 56px;
+    font-size: 40px;
     line-height: 1.2;
     margin-bottom: 20px;
     animation: fadeInUp 0.8s ease;

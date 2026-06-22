@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: buildmat
+    env: python
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn buildmat.wsgi:application"
+    plan: free
+    envVars:
+      - key: DEBUG
+        value: false
+      - key: DATABASE_URL
+        fromDatabase:
+          name: buildmat-db
+          property: connectionString
+
+databases:
+  - name: buildmat-db
+    plan: free
